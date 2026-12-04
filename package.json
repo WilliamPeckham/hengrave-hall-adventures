@@ -1,0 +1,21 @@
+{
+  "name": "hengrave-hall-adventures",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Hengrave Hall Adventures — a stylised 3D exploration game set at Hengrave Hall, Suffolk.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
